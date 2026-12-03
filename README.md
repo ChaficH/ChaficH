@@ -8,7 +8,24 @@ I'm a Computer Science student at **AUST** who builds practical software: full-s
 
 ---
 
-## 💼 Open-Source Contribution
+## 💼 Experience
+
+### Software Development Intern · Le Labo Digital (Sep – Nov 2026)
+
+Worked on two client projects at an AI and digital transformation agency in Beirut (client details confidential):
+
+* A restaurant ordering platform: PostgreSQL data model, TypeScript REST API, Next.js website with a built-in CMS, and a Flutter mobile app with push notifications and live order tracking
+* An interactive AI web campaign: a persona that answers text and voice questions, built with a FastAPI backend, language and speech models, and lip synchronization
+
+**Tech:** TypeScript · Next.js · React · Flutter · Prisma · PostgreSQL · FastAPI · Docker
+
+### Software Engineering Intern · Tobu Pengin (Sep 2026 – Present)
+
+Open-source contributor on Pengin Pi 3, below.
+
+---
+
+## 🐧 Open-Source Contribution
 
 ### [🐧 Pengin Pi 3](https://github.com/Pengin-Open-Source/pengin-pi-3)
 
